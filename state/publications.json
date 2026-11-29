@@ -542,5 +542,18 @@
     "media_id": "18093742232705079",
     "published_at": "2026-11-28T21:04:04.482777+01:00",
     "permalink": "https://www.instagram.com/reel/DgTEa2vJXb0/"
+  },
+  {
+    "episode_id": "bdv-a002",
+    "status": "published",
+    "attempt_at": "2026-11-29T12:03:11.609519+01:00",
+    "video_sha256": "18c6912a59c4cd8f9c36a69d8a7ee7c3bca446b9c1b055988dc10c265bbf966b",
+    "caption_head": "Les électeurs de Bardella vont me détester (Jordan Bardella,",
+    "duration_s": 22.266667,
+    "container_id": "18130714840677183",
+    "upload": "url_studio",
+    "media_id": "18128056964479305",
+    "published_at": "2026-11-29T12:04:23.894712+01:00",
+    "permalink": "https://www.instagram.com/reel/DgUrdQ3y_0U/"
   }
 ]
