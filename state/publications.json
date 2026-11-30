@@ -594,5 +594,18 @@
     "media_id": "18077554562586687",
     "published_at": "2026-11-30T12:04:59.171996+01:00",
     "permalink": "https://www.instagram.com/reel/DgXQTH-BrmA/"
+  },
+  {
+    "episode_id": "bdv-v001",
+    "status": "published",
+    "attempt_at": "2026-11-30T18:04:32.686442+01:00",
+    "video_sha256": "2b46d3d182324fe87a60d58806790cf1e3b1d7a2699722f181a8f778f7449443",
+    "caption_head": "Jordan Bardella : Dans cette ville, la seule réponse autoris",
+    "duration_s": 68.066667,
+    "container_id": "18130997506677183",
+    "upload": "url_studio",
+    "media_id": "18088353809330233",
+    "published_at": "2026-11-30T18:05:44.888048+01:00",
+    "permalink": "https://www.instagram.com/reel/DgX5iyRgYo1/"
   }
 ]
