@@ -391,6 +391,9 @@ def publish_one(item, pubs):
     if from_studio:
         meta = studio_meta(ep_id)
         caption, manifest = meta["caption"], meta.get("manifest", {})
+        over = STATE / "legendes" / f"{ep_id}.txt"      # légende réécrite après fabrication (prioritaire)
+        if over.exists() and over.read_text(encoding="utf-8").strip():
+            caption = over.read_text(encoding="utf-8").strip()
     else:
         caption = (folder / "caption.txt").read_text(encoding="utf-8")
         manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
