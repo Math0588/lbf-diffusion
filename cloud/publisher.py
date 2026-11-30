@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import os
 import sys
 import time
@@ -338,7 +339,8 @@ def next_episode(queue, pubs, assets=frozenset(), studio=None):
         dates = studio_dates()
         cands = [i for i in ids if i not in done]
         if cands:
-            best = max(cands, key=lambda i: dates.get(i, ""))
+            # format v6 « Dans cette ville » (recette des Reels à 2 M de vues) d'abord, puis le plus récent
+            best = max(cands, key=lambda i: (bool(re.search(r"-v\d{3}$", i)), dates.get(i, "")))
             return {"episode_id": best, "source": "studio", "title": ids[best].get("title")}
     for pid in ctl.get("priority", []):
         if pid in ids and pid not in done:
