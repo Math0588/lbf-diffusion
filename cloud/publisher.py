@@ -470,19 +470,32 @@ def publish_youtube(item):
     """Module optionnel YouTube Shorts : jamais bloquant pour Instagram, jamais deux fois le même épisode."""
     sys.path.insert(0, str(Path(__file__).parent))
     import youtube
-    if not youtube.enabled() or item.get("source") == "studio":
+    if not youtube.enabled():
         return
     yts = load("youtube.json", [])
     if any(y["episode_id"] == item["episode_id"] and y.get("video_id") for y in yts):
         return
-    folder = RESERVE / item["episode_id"]
-    caption = (folder / "caption.txt").read_text(encoding="utf-8")
-    seo = json.loads((folder / "seo.json").read_text(encoding="utf-8")) if (folder / "seo.json").exists() else {}
+    ep_id = item["episode_id"]
+    folder = RESERVE / ep_id
+    if item.get("source") == "studio":       # vidéos « Dans cette ville » du studio : réserve publique du studio
+        meta = studio_meta(ep_id)
+        caption, seo = meta.get("caption", ""), meta.get("seo") or {}
+        over = STATE / "legendes" / f"{ep_id}.txt"
+        if over.exists() and over.read_text(encoding="utf-8").strip():
+            caption = over.read_text(encoding="utf-8").strip()
+        video = folder / "video.mp4"
+        if not video.exists():
+            folder.mkdir(parents=True, exist_ok=True)
+            video.write_bytes(_get(f"{STUDIO_DL}/{ep_id}.mp4", timeout=300))
+    else:
+        caption = (folder / "caption.txt").read_text(encoding="utf-8")
+        seo = json.loads((folder / "seo.json").read_text(encoding="utf-8")) if (folder / "seo.json").exists() else {}
+        video = None
     title = seo.get("yt_title") or caption.splitlines()[0][:90]
     desc = seo.get("yt_description") or caption
     tags = seo.get("yt_tags") or ["humour politique", "politique française", "parodie"]
     try:
-        r = youtube.upload(ensure_local(item["episode_id"]), title, desc, tags)
+        r = youtube.upload(video or ensure_local(ep_id), title, desc, tags)
         yts.append({"episode_id": item["episode_id"], "at": now().isoformat(), **r})
         log(f"YouTube : {r.get('url')} ({r.get('privacy')})")
     except Exception as e:
