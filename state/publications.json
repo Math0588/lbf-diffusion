@@ -685,5 +685,18 @@
     "media_id": "18085998419538826",
     "published_at": "2026-12-02T18:03:19.351582+01:00",
     "permalink": "https://www.instagram.com/reel/DgdC2UnxD_3/"
+  },
+  {
+    "episode_id": "bdv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-02T21:02:19.428935+01:00",
+    "video_sha256": "bb7dcab896b58e643eda01e658138c6ff70a36a6cb9864bd9bb6fdb5647d3698",
+    "caption_head": "Jordan Bardella : Dans cette ville, il est interdit de parle",
+    "duration_s": 65.2,
+    "container_id": "18131421952677183",
+    "upload": "url_studio",
+    "media_id": "18103762364453302",
+    "published_at": "2026-12-02T21:04:13.963563+01:00",
+    "permalink": "https://www.instagram.com/reel/DgdXlkOJokI/"
   }
 ]
