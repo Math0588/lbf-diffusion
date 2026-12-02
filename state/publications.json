@@ -659,5 +659,18 @@
     "media_id": "18135275398770137",
     "published_at": "2026-12-01T21:02:33.501514+01:00",
     "permalink": "https://www.instagram.com/reel/DgaykacpghO/"
+  },
+  {
+    "episode_id": "bdv-v004",
+    "status": "published",
+    "attempt_at": "2026-12-02T12:01:56.084741+01:00",
+    "video_sha256": "09aaece434bfa2903b798e80cbbd6b02926b00585adc888e1a1c5c8ab3440f12",
+    "caption_head": "Jordan Bardella : Dans cette ville, il est obligatoire de ré",
+    "duration_s": 65.866667,
+    "container_id": "18131328655677183",
+    "upload": "url_studio",
+    "media_id": "18103788002424235",
+    "published_at": "2026-12-02T12:03:10.528395+01:00",
+    "permalink": "https://www.instagram.com/reel/DgcZpqwSkxA/"
   }
 ]
