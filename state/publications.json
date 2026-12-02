@@ -672,5 +672,18 @@
     "media_id": "18103788002424235",
     "published_at": "2026-12-02T12:03:10.528395+01:00",
     "permalink": "https://www.instagram.com/reel/DgcZpqwSkxA/"
+  },
+  {
+    "episode_id": "zmv-v001",
+    "status": "published",
+    "attempt_at": "2026-12-02T18:02:04.315377+01:00",
+    "video_sha256": "c3df928c6fda71dae86b9dcf0dc0424c2c1159388a38c6d879768eee97edf550",
+    "caption_head": "Éric Zemmour : Dans cette ville, il est interdit de vivre ap",
+    "duration_s": 71.6,
+    "container_id": "18131397133677183",
+    "upload": "url_studio",
+    "media_id": "18085998419538826",
+    "published_at": "2026-12-02T18:03:19.351582+01:00",
+    "permalink": "https://www.instagram.com/reel/DgdC2UnxD_3/"
   }
 ]
