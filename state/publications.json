@@ -698,5 +698,18 @@
     "media_id": "18103762364453302",
     "published_at": "2026-12-02T21:04:13.963563+01:00",
     "permalink": "https://www.instagram.com/reel/DgdXlkOJokI/"
+  },
+  {
+    "episode_id": "mlv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-03T12:02:54.776057+01:00",
+    "video_sha256": "70f16f775a33df160211bdd9666628b6989231f427f259faca85d01702b752a8",
+    "caption_head": "Jean-Luc Mélenchon : Dans cette ville, il est interdit d'êtr",
+    "duration_s": 68.466667,
+    "container_id": "18131532685677183",
+    "upload": "url_studio",
+    "media_id": "18134003179749570",
+    "published_at": "2026-12-03T12:03:46.970637+01:00",
+    "permalink": "https://www.instagram.com/reel/Dge-iipBStL/"
   }
 ]
