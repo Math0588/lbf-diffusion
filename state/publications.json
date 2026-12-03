@@ -711,5 +711,18 @@
     "media_id": "18134003179749570",
     "published_at": "2026-12-03T12:03:46.970637+01:00",
     "permalink": "https://www.instagram.com/reel/Dge-iipBStL/"
+  },
+  {
+    "episode_id": "glv-v001",
+    "status": "published",
+    "attempt_at": "2026-12-03T18:03:13.322841+01:00",
+    "video_sha256": "91f2e2bec8ca5a54799ad8ae3af015ad772e308b1849a3bcbbb0fbe9ca8d7ae0",
+    "caption_head": "Raphaël Glucksmann : Dans cette ville, il est obligatoire d'",
+    "duration_s": 68.266667,
+    "container_id": "18131595637677183",
+    "upload": "url_studio",
+    "media_id": "18150388075569956",
+    "published_at": "2026-12-03T18:05:06.702364+01:00",
+    "permalink": "https://www.instagram.com/reel/Dgfn2h3NdbZ/"
   }
 ]
