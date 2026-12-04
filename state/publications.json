@@ -750,5 +750,18 @@
     "media_id": "18653394247003547",
     "published_at": "2026-12-04T12:04:40.817385+01:00",
     "permalink": "https://www.instagram.com/reel/Dghjb5cshxz/"
+  },
+  {
+    "episode_id": "rnv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-04T18:04:08.036196+01:00",
+    "video_sha256": "4357c313fa2d35061be0c316b5f67736edaef18a54a2b3568d3ed85610c89271",
+    "caption_head": "Teddy Riner : Dans cette ville, il est obligatoire de s'habi",
+    "duration_s": 67.2,
+    "container_id": "18131809822677183",
+    "upload": "url_studio",
+    "media_id": "18459893566192384",
+    "published_at": "2026-12-04T18:05:22.428955+01:00",
+    "permalink": "https://www.instagram.com/reel/DgiMrSDlrg6/"
   }
 ]
