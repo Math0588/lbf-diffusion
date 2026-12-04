@@ -737,5 +737,18 @@
     "media_id": "18663932551038263",
     "published_at": "2026-12-03T21:04:27.735389+01:00",
     "permalink": "https://www.instagram.com/reel/Dgf8X7qT_UV/"
+  },
+  {
+    "episode_id": "mrv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-04T12:03:48.543190+01:00",
+    "video_sha256": "54a17c23de5ed19c91a5172469e1da30c5bd64e1f2072fc42d7de1f5232dd091",
+    "caption_head": "Marine Le Pen : Dans cette ville, tout doit être une rose bl",
+    "duration_s": 66.733333,
+    "container_id": "18131744698677183",
+    "upload": "url_studio",
+    "media_id": "18653394247003547",
+    "published_at": "2026-12-04T12:04:40.817385+01:00",
+    "permalink": "https://www.instagram.com/reel/Dghjb5cshxz/"
   }
 ]
