@@ -763,5 +763,18 @@
     "media_id": "18459893566192384",
     "published_at": "2026-12-04T18:05:22.428955+01:00",
     "permalink": "https://www.instagram.com/reel/DgiMrSDlrg6/"
+  },
+  {
+    "episode_id": "glv-v002",
+    "status": "published",
+    "attempt_at": "2026-12-04T21:04:09.467596+01:00",
+    "video_sha256": "7ab11c712ac3c1c26c9a2c9bc79d09d4145661c134dc01691e614b406ecd08bd",
+    "caption_head": "Raphaël Glucksmann : Dans cette ville, poser une question au",
+    "duration_s": 67.8,
+    "container_id": "18131835496677183",
+    "upload": "url_studio",
+    "media_id": "18086145533651467",
+    "published_at": "2026-12-04T21:05:23.387488+01:00",
+    "permalink": "https://www.instagram.com/reel/DgihRkevcvw/"
   }
 ]
