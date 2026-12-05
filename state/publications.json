@@ -802,5 +802,18 @@
     "media_id": "18121031642157743",
     "published_at": "2026-12-05T18:06:28.547115+01:00",
     "permalink": "https://www.instagram.com/reel/Dgkxn4YAvrK/"
+  },
+  {
+    "episode_id": "bdv-v005",
+    "status": "published",
+    "attempt_at": "2026-12-05T21:05:09.418193+01:00",
+    "video_sha256": "f608368dd046e1af9c0dd17b1f046774ea563441e68f2209d04a092b3a98f572",
+    "caption_head": "Jordan Bardella : Dans cette ville, il est obligatoire d'att",
+    "duration_s": 60.733333,
+    "container_id": "18132062086677183",
+    "upload": "url_studio",
+    "media_id": "18122227964088651",
+    "published_at": "2026-12-05T21:06:24.502388+01:00",
+    "permalink": "https://www.instagram.com/reel/DglGME2z6Lt/"
   }
 ]
