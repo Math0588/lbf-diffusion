@@ -776,5 +776,18 @@
     "media_id": "18086145533651467",
     "published_at": "2026-12-04T21:05:23.387488+01:00",
     "permalink": "https://www.instagram.com/reel/DgihRkevcvw/"
+  },
+  {
+    "episode_id": "zmv-v002",
+    "status": "published",
+    "attempt_at": "2026-12-05T12:04:44.697745+01:00",
+    "video_sha256": "d5a5e70bc3aab852fc32ebdcacea62f6632702a62e08d4fcf0376d9c1ae164e9",
+    "caption_head": "Éric Zemmour : Dans cette ville, être opportuniste est inter",
+    "duration_s": 66.133333,
+    "container_id": "18131959612677183",
+    "upload": "url_studio",
+    "media_id": "18134802823841028",
+    "published_at": "2026-12-05T12:05:41.374546+01:00",
+    "permalink": "https://www.instagram.com/reel/DgkIVvnhnXI/"
   }
 ]
