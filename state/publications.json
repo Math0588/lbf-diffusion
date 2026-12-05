@@ -789,5 +789,18 @@
     "media_id": "18134802823841028",
     "published_at": "2026-12-05T12:05:41.374546+01:00",
     "permalink": "https://www.instagram.com/reel/DgkIVvnhnXI/"
+  },
+  {
+    "episode_id": "mlv-v004",
+    "status": "published",
+    "attempt_at": "2026-12-05T18:04:56.262823+01:00",
+    "video_sha256": "554c6eed4039995173749328a6184c4269ebbea9f97adec7df058c98ae6b2eb0",
+    "caption_head": "Jean-Luc Mélenchon : Dans cette ville, perdre est interdit. ",
+    "duration_s": 68.0,
+    "container_id": "18132034012677183",
+    "upload": "url_studio",
+    "media_id": "18121031642157743",
+    "published_at": "2026-12-05T18:06:28.547115+01:00",
+    "permalink": "https://www.instagram.com/reel/Dgkxn4YAvrK/"
   }
 ]
