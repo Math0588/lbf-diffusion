@@ -383,6 +383,32 @@ def reconcile(pub, user_id):
     return False
 
 
+QUESTIONS = ["Et chez toi, ce serait quoi la loi la plus absurde ?",
+             "Tu fais quoi, toi, le jour où ta ville vote cette loi ?",
+             "Quelle ville on visite après ? Donne le nom.",
+             "Ton maire, il aurait tenu combien de temps ?",
+             "C'est quoi la pire loi que ton maire pourrait sortir ?"]
+
+
+def premier_commentaire(meta: dict, ep_id: str) -> str:
+    """Commentaire du compte posté juste après la vidéo (grille viral-captions-and-ctas, « pinned comment ») :
+    il désamorce le « c'est faux » (le seul fait réel, avec sa source) puis ouvre la discussion par une question.
+    Texte propre à chaque vidéo (jamais le même mot pour mot : pas de signal de spam), sans appât à commentaires."""
+    over = STATE / "commentaires" / f"{ep_id}.txt"           # texte écrit à la main (prioritaire)
+    if over.exists() and over.read_text(encoding="utf-8").strip():
+        return over.read_text(encoding="utf-8").strip()
+    fait = next((t for t in meta.get("narration", []) if t.startswith("Pourquoi")), "")
+    fait = fait.split("?", 1)[-1].strip().rstrip(".")
+    if not fait:
+        c = meta.get("premier_commentaire") or ""
+        return "" if c.startswith("Bataille") else c
+    src = next(iter(meta.get("sources") or []), "")
+    dom = src.split("/")[2].removeprefix("www.") if src.count("/") >= 2 else ""
+    q = QUESTIONS[sum(map(ord, ep_id)) % len(QUESTIONS)]
+    return (f"📌 Le seul truc vrai dans cette vidéo : {fait}" + (f" (source : {dom})" if dom else "")
+            + f". Tout le reste est inventé 😭\n{q}")
+
+
 def publish_one(item, pubs):
     user_id = env("IG_USER_ID")
     ep_id = item["episode_id"]
@@ -445,13 +471,16 @@ def publish_one(item, pubs):
     try:
         r = call("POST", f"{user_id}/media_publish", {"creation_id": c["id"]}, timeout=90)
         pub.update(status="published", media_id=r["id"], published_at=now().isoformat())
-        # commentaire automatique désactivé (compte restreint le 22/11 : signal de spam) ; COMMENT_AUTO=true pour le remettre
-        if from_studio and meta.get("premier_commentaire") and env("COMMENT_AUTO") == "true":
-            try:   # lance le débat : premier commentaire du compte (les deux camps face à face)
-                call("POST", f"{r['id']}/comments", {"message": meta["premier_commentaire"]})
-                pub["premier_commentaire"] = True
+        # commentaire auto du compte sous chaque vidéo (demande du propriétaire, 06/12) ; COMMENT_AUTO=false le coupe
+        texte = premier_commentaire(meta, ep_id) if from_studio else ""
+        if texte and env("COMMENT_AUTO") != "false":
+            time.sleep(45)   # pas collé à la seconde de publication
+            try:
+                call("POST", f"{r['id']}/comments", {"message": texte})
+                pub["premier_commentaire"] = texte
             except ApiError as e:
                 pub["premier_commentaire"] = f"refusé ({e.status})"
+                log(f"Commentaire auto refusé ({e.status}) : il faut la permission instagram_manage_comments")
         try:
             m = call("GET", r["id"], {"fields": "permalink"})
             pub["permalink"] = m.get("permalink")
