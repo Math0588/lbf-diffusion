@@ -842,5 +842,19 @@
     "published_at": "2026-12-06T18:02:11.743110+01:00",
     "premier_commentaire": "refusé (400)",
     "permalink": "https://www.instagram.com/reel/DgnV5vphBSb/"
+  },
+  {
+    "episode_id": "mcv-v007",
+    "status": "published",
+    "attempt_at": "2026-12-06T21:01:05.723674+01:00",
+    "video_sha256": "3a72b72e9bfb987ca6fc311b65390079e9090a6c59066d3fece0cda4b199326d",
+    "caption_head": "Emmanuel Macron : Dans cette ville, s'énerver est interdit. ",
+    "duration_s": 62.533333,
+    "container_id": "18132301666677183",
+    "upload": "url_studio",
+    "media_id": "17983572447135656",
+    "published_at": "2026-12-06T21:02:18.925557+01:00",
+    "premier_commentaire": "refusé (400)",
+    "permalink": "https://www.instagram.com/reel/DgnqhTBq-ev/"
   }
 ]
