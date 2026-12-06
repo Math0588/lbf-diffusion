@@ -828,5 +828,19 @@
     "media_id": "18136833541808726",
     "published_at": "2026-12-06T12:01:49.391311+01:00",
     "permalink": "https://www.instagram.com/reel/Dgmsq-WqZrT/"
+  },
+  {
+    "episode_id": "mrv-v004",
+    "status": "published",
+    "attempt_at": "2026-12-06T18:00:58.361095+01:00",
+    "video_sha256": "e0a2b6fe08943695d5c91b21ef66aa49588479f274b6289c61f96556713c3bb3",
+    "caption_head": "Marine Le Pen : Dans cette ville, le copier-coller est oblig",
+    "duration_s": 66.333333,
+    "container_id": "18132265519677183",
+    "upload": "url_studio",
+    "media_id": "17919843870518492",
+    "published_at": "2026-12-06T18:02:11.743110+01:00",
+    "premier_commentaire": "refusé (400)",
+    "permalink": "https://www.instagram.com/reel/DgnV5vphBSb/"
   }
 ]
