@@ -479,8 +479,8 @@ def publish_one(item, pubs):
                 call("POST", f"{r['id']}/comments", {"message": texte})
                 pub["premier_commentaire"] = texte
             except ApiError as e:
-                pub["premier_commentaire"] = f"refusé ({e.status})"
-                log(f"Commentaire auto refusé ({e.status}) : il faut la permission instagram_manage_comments")
+                pub["premier_commentaire"] = f"refusé ({e.status}) {str(e.body)[:240]}"
+                log(f"Commentaire auto refusé ({e.status}) : {str(e.body)[:400]}")
         try:
             m = call("GET", r["id"], {"fields": "permalink"})
             pub["permalink"] = m.get("permalink")
