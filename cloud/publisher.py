@@ -453,7 +453,8 @@ def publish_one(item, pubs):
     # (SS_PERFORMANCE). Le 1er Reel du jour en essai, les autres normaux : on compare les vues des deux.
     today = now().date().isoformat()
     deja = sum(1 for x in pubs if x.get("status") == "published" and str(x.get("published_at", "")).startswith(today))
-    if load("control.json", {}).get("trial_reels", True) and deja == 0:
+    essai = load("control.json", {}).get("trial_reels", True) and deja == 0
+    if essai:
         try:
             cid, how = create_container(ep_id, {**params, "trial_params": json.dumps(
                 {"graduation_strategy": "SS_PERFORMANCE"})}, studio=from_studio)
@@ -503,6 +504,11 @@ def publish_one(item, pubs):
             pub["permalink"] = m.get("permalink")
         except ApiError:
             pass
+        if from_studio and essai:
+            try:
+                tester_ouvertures(meta, ep_id, params, r["id"])
+            except Exception as e:     # le test ne doit jamais gêner la publication
+                log(f"Test d'ouvertures ignoré : {e!r}")
     except (urllib.error.URLError, TimeoutError, ApiError) as e:
         pub.update(status="publication_uncertain", error=str(e)[:300])
         save("publications.json", pubs)
@@ -510,6 +516,69 @@ def publish_one(item, pubs):
         if not reconcile(pub, user_id):
             notify("publication", f"{ep_id} : publication incertaine, aucune republication automatique.")
     return pub
+
+
+def tester_ouvertures(meta: dict, ep_id: str, params: dict, media_id: str):
+    """Story loop, étape 3 : les 2 autres ouvertures de l'épisode partent en trial reels (montrés seulement aux
+    non-abonnés, jamais promus : MANUAL). Vues, partages, enregistrements comparés à 48 h (mesurer_ouvertures)."""
+    man = meta.get("manifest") or {}
+    vs = man.get("variantes") or []
+    if not vs or not load("control.json", {}).get("test_ouvertures", True):
+        return
+    user_id = env("IG_USER_ID")
+    rec = {"episode_id": ep_id, "at": now().isoformat(),
+           "principale": {"ouverture": (man.get("ouvertures") or [""])[0], "media_id": media_id}, "variantes": []}
+    base = {k: v for k, v in params.items() if k != "trial_params"}
+    for v in vs[:2]:
+        nom = f"{ep_id}_o{v['rang']}"
+        try:
+            c = call("POST", f"{user_id}/media", {**base, "media_type": "REELS", "video_url": public_url(f"{nom}.mp4"),
+                                                  "trial_params": json.dumps({"graduation_strategy": "MANUAL"})})
+            st = wait_container(c["id"])
+            if st.get("status_code") != "FINISHED":
+                raise RuntimeError(f"conteneur {st.get('status_code')} {st.get('status')}")
+            r = call("POST", f"{user_id}/media_publish", {"creation_id": c["id"]}, timeout=90)
+            rec["variantes"].append({"rang": v["rang"], "ouverture": v["ouverture"], "media_id": r["id"]})
+            log(f"Ouverture {v['rang']} en trial reel : « {v['ouverture']} »")
+        except (ApiError, RuntimeError, urllib.error.URLError) as e:
+            rec["variantes"].append({"rang": v["rang"], "ouverture": v["ouverture"], "erreur": str(e)[:240]})
+            log(f"Ouverture {v['rang']} non postée : {str(e)[:240]}")
+            break
+    tests = load("tests_ouvertures.json", [])
+    tests.append(rec)
+    save("tests_ouvertures.json", tests)
+
+
+def mesurer_ouvertures():
+    """À 48 h : vues, portée, partages, enregistrements, temps moyen de chaque ouverture ; gagnante = meilleur
+    (partages + enregistrements) / portée, puis vues. Une mesure refusée (permission) reste notée, sans chiffre."""
+    if env("LIVE_PUBLISH") != "true":
+        return
+    tests = load("tests_ouvertures.json", [])
+    change = False
+    for t in tests:
+        if t.get("resultats") or (now() - dt.datetime.fromisoformat(t["at"])).total_seconds() < 48 * 3600:
+            continue
+        res = []
+        for v in [dict(t["principale"], rang=1)] + [x for x in t["variantes"] if x.get("media_id")]:
+            try:
+                r = call("GET", f"{v['media_id']}/insights", {"metric": "reach,views,shares,saved,ig_reels_avg_watch_time"})
+                val = {d["name"]: (d.get("values") or [{}])[0].get("value") for d in r.get("data", [])}
+                reach = val.get("reach") or 0
+                val["score"] = round(((val.get("shares") or 0) + (val.get("saved") or 0)) / reach, 4) if reach else 0
+                res.append({"rang": v["rang"], "ouverture": v.get("ouverture"), **val})
+            except ApiError as e:
+                res.append({"rang": v["rang"], "ouverture": v.get("ouverture"), "erreur": str(e.body)[:160]})
+        mesures = [x for x in res if "erreur" not in x]
+        if mesures:
+            t["resultats"] = res
+            t["gagnante"] = max(mesures, key=lambda x: (x["score"], x.get("views") or 0))["ouverture"]
+            change = True
+        elif not t.get("erreur_mesure"):
+            t["erreur_mesure"] = res[0].get("erreur") if res else "aucune vidéo"
+            change = True
+    if change:
+        save("tests_ouvertures.json", tests)
 
 
 def publish_youtube(item):
@@ -713,6 +782,10 @@ def main():
         return 0
     maybe_refresh_token()
     collect_metrics(pubs)
+    try:
+        mesurer_ouvertures()
+    except Exception as e:
+        log(f"Mesure des ouvertures ignorée : {e!r}")
     backfill_comments(pubs)
     assets = release_assets()
     cleanup(pubs, assets)
