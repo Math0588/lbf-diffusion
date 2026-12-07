@@ -449,7 +449,21 @@ def publish_one(item, pubs):
             params["cover_url"] = public_url(f"{ep_id}.jpg")
         except Exception as e:
             log(f"Couverture indisponible ({e}) : image extraite de la vidéo")
-    cid, how = create_container(ep_id, params, studio=from_studio)
+    # Reel d'essai (trial reel) : montré d'abord aux NON-abonnés ; Instagram le pousse aux abonnés s'il marche
+    # (SS_PERFORMANCE). Le 1er Reel du jour en essai, les autres normaux : on compare les vues des deux.
+    today = now().date().isoformat()
+    deja = sum(1 for x in pubs if x.get("status") == "published" and str(x.get("published_at", "")).startswith(today))
+    if load("control.json", {}).get("trial_reels", True) and deja == 0:
+        try:
+            cid, how = create_container(ep_id, {**params, "trial_params": json.dumps(
+                {"graduation_strategy": "SS_PERFORMANCE"})}, studio=from_studio)
+            pub["trial"] = True
+        except ApiError as e:
+            log(f"Reel d'essai refusé ({e.status}) : {str(e.body)[:200]} ; publication normale")
+            pub["trial"] = f"refusé ({e.status})"
+            cid, how = create_container(ep_id, params, studio=from_studio)
+    else:
+        cid, how = create_container(ep_id, params, studio=from_studio)
     c = {"id": cid}
     pub.update(container_id=cid, upload=how)
     save("publications.json", pubs)
