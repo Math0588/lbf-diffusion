@@ -884,5 +884,19 @@
     "published_at": "2026-12-07T18:03:12.856093+01:00",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXHAZRLvM01T0UEX0NFDt9z\"}}",
     "permalink": "https://www.instagram.com/reel/Dgp60MJOHL6/"
+  },
+  {
+    "episode_id": "rnv-v004",
+    "status": "published",
+    "attempt_at": "2026-12-07T21:02:05.502125+01:00",
+    "video_sha256": "d3eb4e256442db10f8f2617e782fbe7ad9a86d3d33c2b69924c49620d8f2e58b",
+    "caption_head": "Teddy Riner : Dans cette ville, dire des évidences est oblig",
+    "duration_s": 70.133333,
+    "container_id": "18132540076677183",
+    "upload": "url_studio",
+    "media_id": "17979982011171816",
+    "published_at": "2026-12-07T21:03:20.465657+01:00",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMpFRX8jL2NFhEWYftVTr5l\"}}",
+    "permalink": "https://www.instagram.com/reel/DgqPbMqxuZg/"
   }
 ]
