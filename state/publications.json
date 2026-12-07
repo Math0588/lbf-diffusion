@@ -870,5 +870,19 @@
     "published_at": "2026-12-07T12:03:00.668952+01:00",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwyX4LZbHuNgRCt0xN-mXjy\"}}",
     "permalink": "https://www.instagram.com/reel/DgpRl6_AhuD/"
+  },
+  {
+    "episode_id": "zmv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-07T18:01:58.667141+01:00",
+    "video_sha256": "1a2d4e1ba3a193b5a20ebf05c8ad289169f626e345ce98c77101d58ba4283c43",
+    "caption_head": "Éric Zemmour : Dans cette ville, faire le buzz est obligatoi",
+    "duration_s": 63.466667,
+    "container_id": "18132514054677183",
+    "upload": "url_studio",
+    "media_id": "18104737319389150",
+    "published_at": "2026-12-07T18:03:12.856093+01:00",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXHAZRLvM01T0UEX0NFDt9z\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgp60MJOHL6/"
   }
 ]
