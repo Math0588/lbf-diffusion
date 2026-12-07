@@ -383,17 +383,15 @@ def reconcile(pub, user_id):
     return False
 
 
-QUESTIONS = ["Et chez toi, ce serait quoi la loi la plus absurde ?",
-             "Tu fais quoi, toi, le jour où ta ville vote cette loi ?",
-             "Quelle ville on visite après ? Donne le nom.",
-             "Ton maire, il aurait tenu combien de temps ?",
-             "C'est quoi la pire loi que ton maire pourrait sortir ?"]
+CHUTES = ["Le reste, pas encore.", "Le reste, attendez la campagne.", "Le reste, c'est une question de temps.",
+          "Le reste, on y arrive.", "Le reste, laissez-lui six mois."]
 
 
 def premier_commentaire(meta: dict, ep_id: str) -> str:
-    """Commentaire du compte posté juste après la vidéo (grille viral-captions-and-ctas, « pinned comment ») :
-    il désamorce le « c'est faux » (le seul fait réel, avec sa source) puis ouvre la discussion par une question.
-    Texte propre à chaque vidéo (jamais le même mot pour mot : pas de signal de spam), sans appât à commentaires."""
+    """Commentaire du compte posté juste après la vidéo. Règles du skill top-comment (9 986 commentaires n°1 sur
+    Reddit) : court (~15-25 mots), une seule idée, une affirmation et pas une question, le mot qui fait rire à la fin.
+    Il désamorce le « c'est faux » : la seule phrase vraiment prononcée, avec sa source. Jamais deux fois le même
+    texte mot pour mot (pas de signal de spam), aucun appât à commentaires."""
     over = STATE / "commentaires" / f"{ep_id}.txt"           # texte écrit à la main (prioritaire)
     if over.exists() and over.read_text(encoding="utf-8").strip():
         return over.read_text(encoding="utf-8").strip()
@@ -404,9 +402,13 @@ def premier_commentaire(meta: dict, ep_id: str) -> str:
         return "" if c.startswith("Bataille") else c
     src = next(iter(meta.get("sources") or []), "")
     dom = src.split("/")[2].removeprefix("www.") if src.count("/") >= 2 else ""
-    q = QUESTIONS[sum(map(ord, ep_id)) % len(QUESTIONS)]
-    return (f"📌 Le seul truc vrai dans cette vidéo : {fait}" + (f" (source : {dom})" if dom else "")
-            + f". Tout le reste est inventé 😭\n{q}")
+    chute = CHUTES[sum(map(ord, ep_id)) % len(CHUTES)]
+    cite = re.search(r"«\s*([^»]+?)\s*»", fait)
+    if cite:
+        vrai = f"« {cite.group(1)} » : ça, c'est vraiment sorti" + (f" ({dom})" if dom else "")
+    else:
+        vrai = f"Le seul truc vrai : {fait[0].lower() + fait[1:]}" + (f" ({dom})" if dom else "")
+    return f"📌 {vrai}. {chute}"
 
 
 def publish_one(item, pubs):
