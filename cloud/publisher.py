@@ -473,6 +473,7 @@ def publish_one(item, pubs):
         pub.update(status="published", media_id=r["id"], published_at=now().isoformat())
         # commentaire auto du compte sous chaque vidéo (demande du propriétaire, 06/12) ; COMMENT_AUTO=false le coupe
         texte = premier_commentaire(meta, ep_id) if from_studio else ""
+        pub["commentaire_texte"] = texte            # gardé pour le reposter si Meta refuse (permission manquante)
         if texte and env("COMMENT_AUTO") != "false":
             time.sleep(45)   # pas collé à la seconde de publication
             try:
@@ -640,6 +641,45 @@ def ping() -> int:
         return 1
 
 
+def backfill_comments(pubs):
+    """Toujours un commentaire du compte sous chaque vidéo : on reposte ceux que Meta a refusés (7 derniers jours),
+    2 par passage au plus, et on s'arrête au premier refus (permission toujours absente)."""
+    if env("LIVE_PUBLISH") != "true" or env("COMMENT_AUTO") == "false":
+        return
+    faits = 0
+    for pub in reversed(pubs):
+        if faits >= 2:
+            break
+        if pub.get("status") != "published" or not pub.get("media_id"):
+            continue
+        if not str(pub.get("premier_commentaire") or "").startswith("refusé"):
+            continue
+        try:
+            if (now() - dt.datetime.fromisoformat(pub["published_at"])).days > 7:
+                continue
+        except (KeyError, ValueError):
+            continue
+        texte = pub.get("commentaire_texte")
+        if not texte:
+            try:
+                texte = premier_commentaire(studio_meta(pub["episode_id"]), pub["episode_id"])
+            except Exception:
+                texte = ""
+        if not texte:
+            continue
+        try:
+            call("POST", f"{pub['media_id']}/comments", {"message": texte})
+            pub.update(premier_commentaire=texte, commentaire_texte=texte)
+            faits += 1
+            log(f"Commentaire reposté sous {pub['episode_id']}")
+            time.sleep(30)
+        except ApiError as e:
+            log(f"Commentaire toujours refusé ({e.status}) : {str(e.body)[:200]}")
+            return
+    if faits:
+        save("publications.json", pubs)
+
+
 def main():
     if "--ping" in sys.argv:
         return ping()
@@ -657,6 +697,7 @@ def main():
         return 0
     maybe_refresh_token()
     collect_metrics(pubs)
+    backfill_comments(pubs)
     assets = release_assets()
     cleanup(pubs, assets)
     today = now().date().isoformat()
