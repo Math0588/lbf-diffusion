@@ -856,5 +856,19 @@
     "published_at": "2026-12-06T21:02:18.925557+01:00",
     "premier_commentaire": "refusé (400)",
     "permalink": "https://www.instagram.com/reel/DgnqhTBq-ev/"
+  },
+  {
+    "episode_id": "rnv-v005",
+    "status": "published",
+    "attempt_at": "2026-12-07T12:01:44.986020+01:00",
+    "video_sha256": "773f55078ee223740a13ea74c3e61184696e404cdc15f8d0f600d878381162cd",
+    "caption_head": "Teddy Riner : Dans cette ville, les compliments sont interdi",
+    "duration_s": 66.8,
+    "container_id": "18132430879677183",
+    "upload": "url_studio",
+    "media_id": "17882180805565238",
+    "published_at": "2026-12-07T12:03:00.668952+01:00",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwyX4LZbHuNgRCt0xN-mXjy\"}}",
+    "permalink": "https://www.instagram.com/reel/DgpRl6_AhuD/"
   }
 ]
