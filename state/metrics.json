@@ -1139,5 +1139,12 @@
     "window": "7j",
     "at": "2026-12-08T18:03:03.533543+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AER-wQ-ET5nR1I95yOfMJ_9\"}}"
+  },
+  {
+    "media_id": "18104737319389150",
+    "episode_id": "zmv-v003",
+    "window": "24h",
+    "at": "2026-12-08T18:06:00.981217+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALDZco_LFKJ5d8aM5Nkmylr\"}}"
   }
 ]
