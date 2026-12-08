@@ -929,5 +929,20 @@
     "commentaire_texte": "📌 « la démocratie, c'est du vote » : ça, c'est vraiment sorti (franceinfo.fr). Le reste, pas encore.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APb3TRg7ugVSQIV1GZ_8DiH\"}}",
     "permalink": "https://www.instagram.com/reel/DgsfzrgAAgk/"
+  },
+  {
+    "episode_id": "glv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-08T21:03:01.104253+01:00",
+    "video_sha256": "f8e31e031740177cae0d9a3f8ccbe0ae7ad206e3cb60860ccaaf7eda8f6ebcbe",
+    "caption_head": "Raphaël Glucksmann : Dans cette ville, il est obligatoire de",
+    "duration_s": 59.4,
+    "container_id": "18132762400677183",
+    "upload": "url_studio",
+    "media_id": "18132783292846630",
+    "published_at": "2026-12-08T21:04:15.276887+01:00",
+    "commentaire_texte": "📌 « plier » : ça, c'est vraiment sorti (lcp.fr). Le reste, laissez-lui six mois.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Avnk1MU_2WhrPiWCL5KlKPx\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgs0VIOK4Xo/"
   }
 ]
