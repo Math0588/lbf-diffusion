@@ -914,5 +914,20 @@
     "commentaire_texte": "📌 « il se passe quelque chose » : ça, c'est vraiment sorti (ladn.eu). Le reste, laissez-lui six mois.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJ27QJ8BZ7F42kJs__okaBP\"}}",
     "permalink": "https://www.instagram.com/reel/Dgr2f00Sy2t/"
+  },
+  {
+    "episode_id": "lsv-v002",
+    "status": "published",
+    "attempt_at": "2026-12-08T18:03:07.408794+01:00",
+    "video_sha256": "74f62cf1d50201aac3fb6d0544191ed2eccddb880cfdde895db5a3f426b6da85",
+    "caption_head": "David Lisnard : Dans cette ville, voter est obligatoire pour",
+    "duration_s": 68.67,
+    "container_id": "18132735589677183",
+    "upload": "url_studio",
+    "media_id": "17980732365070763",
+    "published_at": "2026-12-08T18:04:39.457390+01:00",
+    "commentaire_texte": "📌 « la démocratie, c'est du vote » : ça, c'est vraiment sorti (franceinfo.fr). Le reste, pas encore.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APb3TRg7ugVSQIV1GZ_8DiH\"}}",
+    "permalink": "https://www.instagram.com/reel/DgsfzrgAAgk/"
   }
 ]
