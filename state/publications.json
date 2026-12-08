@@ -898,5 +898,21 @@
     "published_at": "2026-12-07T21:03:20.465657+01:00",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMpFRX8jL2NFhEWYftVTr5l\"}}",
     "permalink": "https://www.instagram.com/reel/DgqPbMqxuZg/"
+  },
+  {
+    "episode_id": "lsv-v001",
+    "status": "published",
+    "attempt_at": "2026-12-08T12:02:44.300573+01:00",
+    "video_sha256": "42c3234471f457ac415cb89ff2285f0b0e5df4d7af83a0d33385d3cfb385ac10",
+    "caption_head": "David Lisnard : Dans cette ville, il doit se passer quelque ",
+    "duration_s": 66.3,
+    "trial": "refusé (400)",
+    "container_id": "18132667414677183",
+    "upload": "url_studio",
+    "media_id": "18610159228068128",
+    "published_at": "2026-12-08T12:03:58.702935+01:00",
+    "commentaire_texte": "📌 « il se passe quelque chose » : ça, c'est vraiment sorti (ladn.eu). Le reste, laissez-lui six mois.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJ27QJ8BZ7F42kJs__okaBP\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgr2f00Sy2t/"
   }
 ]
