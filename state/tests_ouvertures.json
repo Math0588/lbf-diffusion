@@ -13,5 +13,20 @@
         "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
       }
     ]
+  },
+  {
+    "episode_id": "dfv-v001",
+    "at": "2026-12-09T12:06:04.936499+01:00",
+    "principale": {
+      "ouverture": "Interdit de rire. Vraiment ?",
+      "media_id": "18096126020229814"
+    },
+    "variantes": [
+      {
+        "rang": 2,
+        "ouverture": "Une blague : 300 €",
+        "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
+      }
+    ]
   }
 ]

@@ -944,5 +944,21 @@
     "commentaire_texte": "📌 « plier » : ça, c'est vraiment sorti (lcp.fr). Le reste, laissez-lui six mois.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Avnk1MU_2WhrPiWCL5KlKPx\"}}",
     "permalink": "https://www.instagram.com/reel/Dgs0VIOK4Xo/"
+  },
+  {
+    "episode_id": "dfv-v001",
+    "status": "published",
+    "attempt_at": "2026-12-09T12:03:39.957385+01:00",
+    "video_sha256": "836e2c716aa092b4872fbf8ef0de2cc7a0d921755345d433632cf20b8cba31c6",
+    "caption_head": "Sylvain Durif : Dans cette ville, il est obligatoire d'être ",
+    "duration_s": 70.0,
+    "trial": "refusé (400)",
+    "container_id": "18132894199677183",
+    "upload": "url_studio",
+    "media_id": "18096126020229814",
+    "published_at": "2026-12-09T12:05:19.357064+01:00",
+    "commentaire_texte": "📌 « très sérieux » : ça, c'est vraiment sorti (tiktok.com). Le reste, on y arrive.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Az3BGfK3hdOsRXOY_KmZ-AH\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgubc0qql0u/"
   }
 ]
