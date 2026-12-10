@@ -960,5 +960,21 @@
     "commentaire_texte": "📌 « très sérieux » : ça, c'est vraiment sorti (tiktok.com). Le reste, on y arrive.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Az3BGfK3hdOsRXOY_KmZ-AH\"}}",
     "permalink": "https://www.instagram.com/reel/Dgubc0qql0u/"
+  },
+  {
+    "episode_id": "lsv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-10T12:01:22.103935+01:00",
+    "video_sha256": "cf77c8f482414355b66c90ff4232e9a3d72a8aebc92ba6e3f31394217da9d21c",
+    "caption_head": "David Lisnard : Dans cette ville, chaque rue est une provinc",
+    "duration_s": 71.87,
+    "trial": "refusé (400)",
+    "container_id": "18133145389677183",
+    "upload": "url_studio",
+    "media_id": "18463178209193631",
+    "published_at": "2026-12-10T12:02:35.269912+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : il propose de créer 30 à 50 provinces à la place des départements et des régions (france3-regions.franceinfo.fr). Le reste, attendez la campagne.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6pcww0Lw3Wo0ZyLmLrrxFc\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgw_7cLSwxR/"
   }
 ]

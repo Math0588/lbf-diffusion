@@ -28,5 +28,20 @@
         "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
       }
     ]
+  },
+  {
+    "episode_id": "lsv-v003",
+    "at": "2026-12-10T12:03:20.762715+01:00",
+    "principale": {
+      "ouverture": "Ta cuisine est une province ?",
+      "media_id": "18463178209193631"
+    },
+    "variantes": [
+      {
+        "rang": 2,
+        "ouverture": "50 provinces dans une seule rue",
+        "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
+      }
+    ]
   }
 ]
