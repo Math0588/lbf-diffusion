@@ -1195,5 +1195,47 @@
     "window": "24h",
     "at": "2026-12-09T12:33:39.029582+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AP1rSTNcnBRdkFu7m5CcJ1t\"}}"
+  },
+  {
+    "media_id": "18085998419538826",
+    "episode_id": "zmv-v001",
+    "window": "7j",
+    "at": "2026-12-10T07:24:40.674736+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoJzEuZb2OrFqBEzGLtd6zQ\"}}"
+  },
+  {
+    "media_id": "18103762364453302",
+    "episode_id": "bdv-v003",
+    "window": "7j",
+    "at": "2026-12-10T07:24:40.833176+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcW66wk5J1oKX5IHQxMLIGD\"}}"
+  },
+  {
+    "media_id": "17919843870518492",
+    "episode_id": "mrv-v004",
+    "window": "72h",
+    "at": "2026-12-10T07:24:41.574882+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYeNVMb0WuS03--wkCTCnqZ\"}}"
+  },
+  {
+    "media_id": "17983572447135656",
+    "episode_id": "mcv-v007",
+    "window": "72h",
+    "at": "2026-12-10T07:24:41.738333+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyYFQBdbyD4FpdhYbet-qJu\"}}"
+  },
+  {
+    "media_id": "17980732365070763",
+    "episode_id": "lsv-v002",
+    "window": "24h",
+    "at": "2026-12-10T07:24:41.902981+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AijAPP23nqJgcEoyISnALTI\"}}"
+  },
+  {
+    "media_id": "18132783292846630",
+    "episode_id": "glv-v003",
+    "window": "24h",
+    "at": "2026-12-10T07:24:42.219708+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aa5A89ge34F7QW11m_YwX2V\"}}"
   }
 ]
