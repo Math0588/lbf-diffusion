@@ -976,5 +976,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : il propose de créer 30 à 50 provinces à la place des départements et des régions (france3-regions.franceinfo.fr). Le reste, attendez la campagne.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6pcww0Lw3Wo0ZyLmLrrxFc\"}}",
     "permalink": "https://www.instagram.com/reel/Dgw_7cLSwxR/"
+  },
+  {
+    "episode_id": "dfv-v002",
+    "status": "published",
+    "attempt_at": "2026-12-10T18:01:45.225947+01:00",
+    "video_sha256": "b745e1b3d64b251ae0ffadf523f3bc027dbd029e08f73444b5953d814c93773b",
+    "caption_head": "Sylvain Durif : Dans cette ville, 500 signatures sont obliga",
+    "duration_s": 74.67,
+    "container_id": "18133223680677183",
+    "upload": "url_studio",
+    "media_id": "17921199528495111",
+    "published_at": "2026-12-10T18:02:56.502928+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : en 2017, déjà candidat, il n'a pas obtenu ses 500 parrainages (candidator.fr). Le reste, laissez-lui six mois.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcYyCQbus4_0vY2eoul-9fO\"}}",
+    "permalink": "https://www.instagram.com/reel/DgxpLJ1Bctw/"
   }
 ]
