@@ -991,5 +991,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : en 2017, déjà candidat, il n'a pas obtenu ses 500 parrainages (candidator.fr). Le reste, laissez-lui six mois.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcYyCQbus4_0vY2eoul-9fO\"}}",
     "permalink": "https://www.instagram.com/reel/DgxpLJ1Bctw/"
+  },
+  {
+    "episode_id": "mlv-v005",
+    "status": "published",
+    "attempt_at": "2026-12-10T21:01:48.223614+01:00",
+    "video_sha256": "fc6df2a0a88c2a183b779c924c2d34949571024639b58de97576920d9abf0aba",
+    "caption_head": "Jean-Luc Mélenchon : Dans cette ville, tout doit s'arrêter a",
+    "duration_s": 65.33,
+    "container_id": "18133254682677183",
+    "upload": "url_studio",
+    "media_id": "18131597899665647",
+    "published_at": "2026-12-10T21:03:00.209140+01:00",
+    "commentaire_texte": "📌 « Ça commence à bien faire » : ça, c'est vraiment sorti (ozap.com). Le reste, c'est une question de temps.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ajcd6t3W3ClEVa6Pk5lXIgf\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgx9ykdixf2/"
   }
 ]
