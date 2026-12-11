@@ -44,5 +44,20 @@
         "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
       }
     ]
+  },
+  {
+    "episode_id": "lsv-v004",
+    "at": "2026-12-11T12:05:03.280340+01:00",
+    "principale": {
+      "ouverture": "Ta mère avec sept doigts ?",
+      "media_id": "18142003225788444"
+    },
+    "variantes": [
+      {
+        "rang": 2,
+        "ouverture": "12 millions de vidéos IA par jour",
+        "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
+      }
+    ]
   }
 ]

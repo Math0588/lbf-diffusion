@@ -1006,5 +1006,21 @@
     "commentaire_texte": "📌 « Ça commence à bien faire » : ça, c'est vraiment sorti (ozap.com). Le reste, c'est une question de temps.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ajcd6t3W3ClEVa6Pk5lXIgf\"}}",
     "permalink": "https://www.instagram.com/reel/Dgx9ykdixf2/"
+  },
+  {
+    "episode_id": "lsv-v004",
+    "status": "published",
+    "attempt_at": "2026-12-11T12:02:22.513558+01:00",
+    "video_sha256": "c0cd1ec2403866f5dc66ae2f59bd039c3e844b9f0c64439ad94a1c1deb5b2953",
+    "caption_head": "David Lisnard : Dans cette ville, tout doit être fait par IA",
+    "duration_s": 66.93,
+    "trial": "refusé (400)",
+    "container_id": "18133390390677183",
+    "upload": "url_studio",
+    "media_id": "18142003225788444",
+    "published_at": "2026-12-11T12:04:17.597980+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : sa campagne décolle sur les réseaux grâce à des vidéos décalées faites par IA (publicsenat.fr). Le reste, c'est une question de temps.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1RknxznCph1a60XPgw8CCz\"}}",
+    "permalink": "https://www.instagram.com/reel/Dgzk62khVFR/"
   }
 ]
