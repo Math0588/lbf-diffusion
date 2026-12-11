@@ -28,7 +28,8 @@
         "ouverture": "Une blague : 300 €",
         "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
       }
-    ]
+    ],
+    "erreur_mesure": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Agux0xisfefnVsiEPWAHRLn\"}}"
   },
   {
     "episode_id": "lsv-v003",
