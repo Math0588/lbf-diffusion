@@ -1037,5 +1037,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : elle a demandé à ses députés de ne jamais venir en tongs et chemisette à fleurs (tahiti-infos.com). Le reste, on y arrive.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYFudwQOroRJLxYvmw5V4XP\"}}",
     "permalink": "https://www.instagram.com/reel/Dg0OEdRhDH5/"
+  },
+  {
+    "episode_id": "dfv-v003",
+    "status": "published",
+    "attempt_at": "2026-12-11T21:03:05.743200+01:00",
+    "video_sha256": "c3e3743e0f5880208e0d3ccfaab97b04726db857c777dd0207dd36c63f93840e",
+    "caption_head": "Sylvain Durif : Dans cette ville, la révérence devant une co",
+    "duration_s": 70.2,
+    "container_id": "18133500016677183",
+    "upload": "url_studio",
+    "media_id": "18183124498453736",
+    "published_at": "2026-12-11T21:04:19.367791+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : candidat à la présidentielle, il se fait appeler le Grand Monarque (shows.acast.com). Le reste, pas encore.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8bIlafUhyJloAUU1J6mpmg\"}}",
+    "permalink": "https://www.instagram.com/reel/Dg0ivxahiVq/"
   }
 ]
