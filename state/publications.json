@@ -1022,5 +1022,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : sa campagne décolle sur les réseaux grâce à des vidéos décalées faites par IA (publicsenat.fr). Le reste, c'est une question de temps.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1RknxznCph1a60XPgw8CCz\"}}",
     "permalink": "https://www.instagram.com/reel/Dgzk62khVFR/"
+  },
+  {
+    "episode_id": "mrv-v005",
+    "status": "published",
+    "attempt_at": "2026-12-11T18:02:38.490530+01:00",
+    "video_sha256": "d41d6bbfa2007e4ac36b62ca9b48ad69e19636a55c417f79ac7c4d62b87661db",
+    "caption_head": "Marine Le Pen : Dans cette ville, la cravate est obligatoire",
+    "duration_s": 68.47,
+    "container_id": "18133470418677183",
+    "upload": "url_studio",
+    "media_id": "18458055589120593",
+    "published_at": "2026-12-11T18:03:52.697264+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : elle a demandé à ses députés de ne jamais venir en tongs et chemisette à fleurs (tahiti-infos.com). Le reste, on y arrive.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYFudwQOroRJLxYvmw5V4XP\"}}",
+    "permalink": "https://www.instagram.com/reel/Dg0OEdRhDH5/"
   }
 ]
