@@ -1,5 +1,5 @@
 {
- "paused": false,
+ "paused": true,
  "slot": "18:30",
  "slots": [
   "12:00",
@@ -75,10 +75,11 @@
   "dfv-s01e03"
  ],
  "priority_note": "Ordre : format v4 (situation précise, voix Gemini Charon) en tête ; puis le reste des nouvelles versions.",
- "min_video_date": "2026-11-25T21:20:00Z",
- "min_video_date_note": "Ne publier que les nouvelles versions : vidéos déposées (ou remixées) après cette date.",
+ "min_video_date": "2026-12-11T20:15:00Z",
+ "min_video_date_note": "11/12 : seules les vidéos du nouveau format court (déposées après cette date) partiront à la reprise ; l'ancien format en réserve ne sera jamais publié.",
  "slots_note": "3 Reels par jour (choix du propriétaire, 25/11) : midi, sortie du travail, soirée.",
  "ordre": "recentes",
  "ordre_note": "Demande du propriétaire (26/11 et 30/11) : les nouvelles vidéos partent en premier ; format v6 « Dans cette ville » avant tout le reste.",
- "exclude_note": "30/11 : versions avec le héros Enzo et des animaux, remplacées par mcv-v003, mrv-v002, mlv-v002, bdv-v003, mcv-v004 (consigne du propriétaire)."
+ "exclude_note": "30/11 : versions avec le héros Enzo et des animaux, remplacées par mcv-v003, mrv-v002, mlv-v002, bdv-v003, mcv-v004 (consigne du propriétaire).",
+ "paused_note": "11/12 : pause demandée par le propriétaire (vidéos jugées mauvaises) jusqu'à validation du nouveau format court ; ne rien publier avant."
 }
