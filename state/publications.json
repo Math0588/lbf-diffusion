@@ -1068,5 +1068,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : pour elle, Macron n'a plus la légitimité pour signer un accord européen (dhnet.be). Le reste, attendez la campagne.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3mJ-aujCN-9A3HzOd4zzGW\"}}",
     "permalink": "https://www.instagram.com/reel/DhFmpMiPRqV/"
+  },
+  {
+    "episode_id": "rnv-v102",
+    "status": "published",
+    "attempt_at": "2026-12-18T18:04:55.916967+01:00",
+    "video_sha256": "2ec189e6c6e3774d0401a84a41786b982e8daeabc4ed73cb96abafe2d73ed231",
+    "caption_head": "Teddy Riner : Si Teddy Riner était maire, chaque dispute se ",
+    "duration_s": 43.47,
+    "container_id": "18135259990677183",
+    "upload": "url_studio",
+    "media_id": "17971914462212783",
+    "published_at": "2026-12-18T18:05:49.916492+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : candidat à l'Élysée, il n'exclut pas de disputer les JO de 2028 (lcp.fr). Le reste, c'est une question de temps.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ag0Qe-_icS8pbDKYHtTJmgf\"}}",
+    "permalink": "https://www.instagram.com/reel/DhGP5rpC_9w/"
   }
 ]
