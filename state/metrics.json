@@ -1545,5 +1545,12 @@
     "window": "7j",
     "at": "2026-12-18T18:04:50.541698+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1-D3baNtWugKsSHgpkIyF1\"}}"
+  },
+  {
+    "media_id": "18183124498453736",
+    "episode_id": "dfv-v003",
+    "window": "7j",
+    "at": "2026-12-18T21:04:42.575035+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABU8uoRexAL3qVP51-fYHdA\"}}"
   }
 ]

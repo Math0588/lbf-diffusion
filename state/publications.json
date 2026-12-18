@@ -1083,5 +1083,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : candidat à l'Élysée, il n'exclut pas de disputer les JO de 2028 (lcp.fr). Le reste, c'est une question de temps.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ag0Qe-_icS8pbDKYHtTJmgf\"}}",
     "permalink": "https://www.instagram.com/reel/DhGP5rpC_9w/"
+  },
+  {
+    "episode_id": "bdv-v102",
+    "status": "published",
+    "attempt_at": "2026-12-18T21:04:47.977075+01:00",
+    "video_sha256": "18bbfff5d35b5577b084a083b8651c689cf4d12dd218d63e8497b08e559575b6",
+    "caption_head": "Jordan Bardella : Si Bardella était maire, qui critique la v",
+    "duration_s": 41.6,
+    "container_id": "18135296635677183",
+    "upload": "url_studio",
+    "media_id": "18022004591748662",
+    "published_at": "2026-12-18T21:05:41.120705+01:00",
+    "commentaire_texte": "📌 « Je sais ce qui arrive lorsqu'il quitte le PSG » : ça, c'est vraiment sorti (lavenir.net). Le reste, attendez la campagne.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFhpcwWBekRiOVS0-4-BOXJ\"}}",
+    "permalink": "https://www.instagram.com/reel/DhGkegcBgfl/"
   }
 ]
