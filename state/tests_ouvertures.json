@@ -44,7 +44,8 @@
         "ouverture": "50 provinces dans une seule rue",
         "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
       }
-    ]
+    ],
+    "erreur_mesure": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4KU4gSRhXYVg6uDnwYL992\"}}"
   },
   {
     "episode_id": "lsv-v004",
@@ -59,6 +60,7 @@
         "ouverture": "12 millions de vidéos IA par jour",
         "erreur": "HTTP 400: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"error_subcode\":2207081,\"is_transient\":false,\"error_user_msg\":\"Le compte Instagram n’a pas le nombre de followers requis "
       }
-    ]
+    ],
+    "erreur_mesure": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmSUjyD7EWpJE3_UaEVCfGF\"}}"
   }
 ]

@@ -1052,5 +1052,21 @@
     "commentaire_texte": "📌 Le seul truc vrai : candidat à la présidentielle, il se fait appeler le Grand Monarque (shows.acast.com). Le reste, pas encore.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8bIlafUhyJloAUU1J6mpmg\"}}",
     "permalink": "https://www.instagram.com/reel/Dg0ivxahiVq/"
+  },
+  {
+    "episode_id": "mrv-v102",
+    "status": "published",
+    "attempt_at": "2026-12-18T12:04:28.466140+01:00",
+    "video_sha256": "05591efc103197ce39664de1022bed3d0ce24cf93b700f5d49c484deacfc0af3",
+    "caption_head": "Marine Le Pen : Si Marine Le Pen était maire, qui s'en va pe",
+    "duration_s": 42.67,
+    "trial": "refusé (400)",
+    "container_id": "18135176722677183",
+    "upload": "url_studio",
+    "media_id": "18344219566276302",
+    "published_at": "2026-12-18T12:05:25.009045+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : pour elle, Macron n'a plus la légitimité pour signer un accord européen (dhnet.be). Le reste, attendez la campagne.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3mJ-aujCN-9A3HzOd4zzGW\"}}",
+    "permalink": "https://www.instagram.com/reel/DhFmpMiPRqV/"
   }
 ]
