@@ -1098,5 +1098,21 @@
     "commentaire_texte": "📌 « Je sais ce qui arrive lorsqu'il quitte le PSG » : ça, c'est vraiment sorti (lavenir.net). Le reste, attendez la campagne.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFhpcwWBekRiOVS0-4-BOXJ\"}}",
     "permalink": "https://www.instagram.com/reel/DhGkegcBgfl/"
+  },
+  {
+    "episode_id": "zmv-v103",
+    "status": "published",
+    "attempt_at": "2026-12-19T12:00:30.044208+01:00",
+    "video_sha256": "c904209cea7631b1a99571bea3ecbd7a07a3645a21539d70b3c6dfee7b76a783",
+    "caption_head": "Éric Zemmour : Si Zemmour était maire, tout se ferait une se",
+    "duration_s": 43.47,
+    "trial": "refusé (400)",
+    "container_id": "18135455443677183",
+    "upload": "url_studio",
+    "media_id": "18160535296535526",
+    "published_at": "2026-12-19T12:01:43.521746+01:00",
+    "commentaire_texte": "📌 « C'est ma dernière campagne » : ça, c'est vraiment sorti (lagazettefrance.fr). Le reste, pas encore.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjazaeqqtcaTTtqJGQ8wuaH\"}}",
+    "permalink": "https://www.instagram.com/reel/DhIK-66OCUa/"
   }
 ]
