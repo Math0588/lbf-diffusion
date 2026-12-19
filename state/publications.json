@@ -1129,5 +1129,20 @@
     "commentaire_texte": "📌 Le seul truc vrai : il assure avoir déjà recueilli 500 promesses de parrainage (rcf.fr). Le reste, c'est une question de temps.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtmmFB1O-UYBp0e5zNF8NvW\"}}",
     "permalink": "https://www.instagram.com/reel/DhI0O7YIDib/"
+  },
+  {
+    "episode_id": "glv-v103",
+    "status": "published",
+    "attempt_at": "2026-12-19T21:01:18.517107+01:00",
+    "video_sha256": "f684506bf02290ba28b3d72be6d878c9978e84ad8fa2be089f3c84a842270391",
+    "caption_head": "Raphaël Glucksmann : Si Glucksmann était maire, quand un hab",
+    "duration_s": 42.07,
+    "container_id": "18135574369677183",
+    "upload": "url_studio",
+    "media_id": "17903440458397292",
+    "published_at": "2026-12-19T21:02:49.821153+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : pour lui, si la France tombe en 2027, toute l'Europe tombera (touteleurope.eu). Le reste, pas encore.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbWs7IYL_-8z_WeC-EIYrBu\"}}",
+    "permalink": "https://www.instagram.com/reel/DhJI-qFAJiC/"
   }
 ]
