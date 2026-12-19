@@ -1114,5 +1114,20 @@
     "commentaire_texte": "📌 « C'est ma dernière campagne » : ça, c'est vraiment sorti (lagazettefrance.fr). Le reste, pas encore.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjazaeqqtcaTTtqJGQ8wuaH\"}}",
     "permalink": "https://www.instagram.com/reel/DhIK-66OCUa/"
+  },
+  {
+    "episode_id": "lsv-v103",
+    "status": "published",
+    "attempt_at": "2026-12-19T18:00:48.451408+01:00",
+    "video_sha256": "108580fec08e9a1b30c2eaf5ade6a24f95ae915169f0fa3caa60d929f444995c",
+    "caption_head": "David Lisnard : Si Lisnard était maire, on paierait tout ave",
+    "duration_s": 42.0,
+    "container_id": "18135538564677183",
+    "upload": "url_studio",
+    "media_id": "18084866777726495",
+    "published_at": "2026-12-19T18:01:39.753623+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : il assure avoir déjà recueilli 500 promesses de parrainage (rcf.fr). Le reste, c'est une question de temps.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtmmFB1O-UYBp0e5zNF8NvW\"}}",
+    "permalink": "https://www.instagram.com/reel/DhI0O7YIDib/"
   }
 ]
