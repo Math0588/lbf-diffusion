@@ -1160,5 +1160,20 @@
     "commentaire_texte": "📌 « Il serait sage qu'il fasse ses cartons » : ça, c'est vraiment sorti (jeanmarcmorandini.com). Le reste, c'est une question de temps.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzG4kvFGfTk3_1QyK3WF9YH\"}}",
     "permalink": "https://www.instagram.com/reel/DhKv7p6hpUO/"
+  },
+  {
+    "episode_id": "rnv-v103",
+    "status": "published",
+    "attempt_at": "2026-12-20T18:02:24.889527+01:00",
+    "video_sha256": "7151abae2914e6a4fe85cfe943cac2468ae0957f232588463a5a00c0e3234649",
+    "caption_head": "Teddy Riner : Si Riner était maire, ni droite ni gauche : on",
+    "duration_s": 38.93,
+    "container_id": "18135811204677183",
+    "upload": "url_studio",
+    "media_id": "17986205961136823",
+    "published_at": "2026-12-20T18:03:40.421388+01:00",
+    "commentaire_texte": "📌 « ni de droite ni de gauche » : ça, c'est vraiment sorti (lalibre.be). Le reste, on y arrive.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AN9y_XqiGYRnbVzcvk-aJJq\"}}",
+    "permalink": "https://www.instagram.com/reel/DhLZMVqOC2E/"
   }
 ]
