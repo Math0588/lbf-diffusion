@@ -1175,5 +1175,20 @@
     "commentaire_texte": "📌 « ni de droite ni de gauche » : ça, c'est vraiment sorti (lalibre.be). Le reste, on y arrive.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AN9y_XqiGYRnbVzcvk-aJJq\"}}",
     "permalink": "https://www.instagram.com/reel/DhLZMVqOC2E/"
+  },
+  {
+    "episode_id": "mlv-v102",
+    "status": "published",
+    "attempt_at": "2026-12-20T21:02:31.924383+01:00",
+    "video_sha256": "778ce7b450df1b10fb3569fa07d4daedac545f5f999c113913d2c9b5ffc22a3b",
+    "caption_head": "Jean-Luc Mélenchon : Si Mélenchon était maire, il faudrait t",
+    "duration_s": 43.13,
+    "container_id": "18135848470677183",
+    "upload": "url_studio",
+    "media_id": "18185274862429527",
+    "published_at": "2026-12-20T21:03:26.414279+01:00",
+    "commentaire_texte": "📌 « impérativement élargir » : ça, c'est vraiment sorti (dhnet.be). Le reste, pas encore.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ao6Pm-B-hJE5pbBRm8bpYWP\"}}",
+    "permalink": "https://www.instagram.com/reel/DhLtzuvS4qT/"
   }
 ]
