@@ -1144,5 +1144,21 @@
     "commentaire_texte": "📌 Le seul truc vrai : pour lui, si la France tombe en 2027, toute l'Europe tombera (touteleurope.eu). Le reste, pas encore.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbWs7IYL_-8z_WeC-EIYrBu\"}}",
     "permalink": "https://www.instagram.com/reel/DhJI-qFAJiC/"
+  },
+  {
+    "episode_id": "bdv-v103",
+    "status": "published",
+    "attempt_at": "2026-12-20T12:01:50.232418+01:00",
+    "video_sha256": "ec4c1b9f05df6edaaa648c984beb77dc9a3ab1a2216b90c496df8a3ef842b595",
+    "caption_head": "Jordan Bardella : Si Bardella était maire, chaque habitant d",
+    "duration_s": 40.27,
+    "trial": "refusé (400)",
+    "container_id": "18135722752677183",
+    "upload": "url_studio",
+    "media_id": "18585558826073506",
+    "published_at": "2026-12-20T12:02:42.846318+01:00",
+    "commentaire_texte": "📌 « Il serait sage qu'il fasse ses cartons » : ça, c'est vraiment sorti (jeanmarcmorandini.com). Le reste, c'est une question de temps.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzG4kvFGfTk3_1QyK3WF9YH\"}}",
+    "permalink": "https://www.instagram.com/reel/DhKv7p6hpUO/"
   }
 ]
