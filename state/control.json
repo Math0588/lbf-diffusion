@@ -22,7 +22,8 @@
     "bdv-v002",
     "mcv-v002",
     "dfv-v101",
-    "lsv-v105"
+    "lsv-v105",
+    "lsv-v106"
   ],
   "priority": [
     "glv-u07",
@@ -82,6 +83,6 @@
   "slots_note": "3 Reels par jour (choix du propriétaire, 25/11) : midi, sortie du travail, soirée.",
   "ordre": "recentes",
   "ordre_note": "Demande du propriétaire (26/11 et 30/11) : les nouvelles vidéos partent en premier ; format v6 « Dans cette ville » avant tout le reste.",
-  "exclude_note": "30/11 : versions avec le héros Enzo et des animaux, remplacées par mcv-v003, mrv-v002, mlv-v002, bdv-v003, mcv-v004 (consigne du propriétaire). 18/12 : dfv-v101 exclue (vidéo test du format court : sticker tronqué, ancienne légende). 20/12 : lsv-v105 exclue tant que la 1re vidéo test du format « histoire » n'est pas validée.",
+  "exclude_note": "30/11 : versions avec le héros Enzo et des animaux, remplacées par mcv-v003, mrv-v002, mlv-v002, bdv-v003, mcv-v004 (consigne du propriétaire). 18/12 : dfv-v101 exclue (vidéo test du format court : sticker tronqué, ancienne légende). 20/12 : lsv-v105 exclue tant que la 1re vidéo test du format « histoire » n'est pas validée. lsv-v106 (version corrigée) aussi, jusqu'au feu vert du propriétaire sur le nouveau format.",
   "paused_note": "18/12 : reprise demandée par le propriétaire (« Tu peux continuer à poster ») ; 11/12–18/12 : pause pendant la refonte au format court."
 }
