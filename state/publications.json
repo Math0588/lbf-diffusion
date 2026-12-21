@@ -1206,5 +1206,20 @@
     "commentaire_texte": "📌 « meilleur antidote » : ça, c'est vraiment sorti (dhnet.be). Le reste, on y arrive.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6f42jjjAFO7N5Udxto7600\"}}",
     "permalink": "https://www.instagram.com/reel/DhNU6SZBIAT/"
+  },
+  {
+    "episode_id": "glv-v104",
+    "status": "published",
+    "attempt_at": "2026-12-21T18:04:07.899961+01:00",
+    "video_sha256": "2bd6c9a70329a57544e3c0b0c6746979048c27f11d36ce722441a7958d15a04e",
+    "caption_head": "Raphaël Glucksmann : Si Glucksmann était maire, tout se déci",
+    "duration_s": 43.2,
+    "container_id": "18136067533677183",
+    "upload": "url_studio",
+    "media_id": "18187154047426354",
+    "published_at": "2026-12-21T18:05:21.371575+01:00",
+    "commentaire_texte": "📌 Le seul truc vrai : il a gagné sa primaire avec plus de 66 % des voix (dhnet.be). Le reste, attendez la campagne.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANb_guIQ4NYb-Q_C_vWS-WO\"}}",
+    "permalink": "https://www.instagram.com/reel/DhN-MB0Ne7J/"
   }
 ]
