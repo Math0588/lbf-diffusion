@@ -1190,5 +1190,21 @@
     "commentaire_texte": "📌 « impérativement élargir » : ça, c'est vraiment sorti (dhnet.be). Le reste, pas encore.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ao6Pm-B-hJE5pbBRm8bpYWP\"}}",
     "permalink": "https://www.instagram.com/reel/DhLtzuvS4qT/"
+  },
+  {
+    "episode_id": "lsv-v104",
+    "status": "published",
+    "attempt_at": "2026-12-21T12:03:26.837720+01:00",
+    "video_sha256": "55542b58d57b2e5eeb9c545714cfce38c8fc2eb530f16f0c8e2edc41b9911e2e",
+    "caption_head": "David Lisnard : Si Lisnard était maire, chaque problème aura",
+    "duration_s": 41.73,
+    "trial": "refusé (400)",
+    "container_id": "18135985567677183",
+    "upload": "url_studio",
+    "media_id": "17930857974201802",
+    "published_at": "2026-12-21T12:04:21.974716+01:00",
+    "commentaire_texte": "📌 « meilleur antidote » : ça, c'est vraiment sorti (dhnet.be). Le reste, on y arrive.",
+    "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6f42jjjAFO7N5Udxto7600\"}}",
+    "permalink": "https://www.instagram.com/reel/DhNU6SZBIAT/"
   }
 ]
