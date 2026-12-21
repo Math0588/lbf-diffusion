@@ -338,6 +338,9 @@ def next_episode(queue, pubs, assets=frozenset(), studio=None):
     if ctl.get("ordre") == "recentes" and ids:      # la vidéo la plus récemment fabriquée part en premier
         dates = studio_dates()
         cands = [i for i in ids if i not in done]
+        for pid in ctl.get("priority", []):     # ordre éditorial choisi à la main : passe avant « la plus récente »
+            if pid in cands:
+                return {"episode_id": pid, "source": "studio", "title": ids[pid].get("title")}
         if cands:
             # format v6 « Dans cette ville » (recette des Reels à 2 M de vues) d'abord, puis le plus récent
             best = max(cands, key=lambda i: (bool(re.search(r"-v\d{3}$", i)), dates.get(i, "")))
