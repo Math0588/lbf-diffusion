@@ -1236,5 +1236,20 @@
     "commentaire_texte": "📌 « tutrice » : ça, c'est vraiment sorti (letribunaldunet.fr). Le reste, c'est une question de temps.",
     "premier_commentaire": "refusé (400) {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Abvp2FCEdZ_QU7NDGbtrp7n\"}}",
     "permalink": "https://www.instagram.com/reel/DhOSx0cRodA/"
+  },
+  {
+    "episode_id": "mlv-v104",
+    "status": "published",
+    "attempt_at": "2026-12-22T12:01:27.300868+01:00",
+    "video_sha256": "856d53f89ce978dc2f89a6b2480ca7828004766f6f173ec524cad66ea1bfe0d8",
+    "caption_head": "Mélenchonville, partie 2 : Ici, on partage tout 😭\n\nLes vrais",
+    "duration_s": 52.07,
+    "trial": "refusé (400)",
+    "container_id": "18136257604677183",
+    "upload": "url_studio",
+    "media_id": "18186355225434531",
+    "published_at": "2026-12-22T12:02:19.938697+01:00",
+    "commentaire_texte": "",
+    "permalink": "https://www.instagram.com/reel/DhP5ea3hezZ/"
   }
 ]
