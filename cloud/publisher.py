@@ -327,6 +327,9 @@ def next_episode(queue, pubs, assets=frozenset(), studio=None):
     # 0 bis) ordre éditorial (state/control.json) : liste « priority », puis ultra > Riner/Durif > mèmes > reste
     ctl = load("control.json", {})
     done = done | set(ctl.get("exclude", []))
+    # « pas_avant » : {"rnv-v105": "2026-12-31"} = vidéo de saison, retenue jusqu'à cette date (heure de Paris)
+    jour = dt.datetime.now(TZ).date().isoformat()
+    done = done | {i for i, d in (ctl.get("pas_avant") or {}).items() if jour < str(d)}
     ids = {it["id"]: it for it in studio or []}
     cutoff = ctl.get("min_video_date")      # seulement les nouvelles versions (son v2, format v3, remix)
     if cutoff and ids:

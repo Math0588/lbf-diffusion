@@ -24,9 +24,14 @@
     "dfv-v101",
     "lsv-v105",
     "lsv-v106",
-    "lsv-v107"
+    "lsv-v107",
+    "mrv-v105",
+    "lsv-v109",
+    "zmv-v106"
   ],
   "priority": [
+    "rnv-v105",
+    "zmv-v106",
     "mlv-v104",
     "mcv-v010",
     "glv-v106",
@@ -39,7 +44,8 @@
     "rnv-v104",
     "bdv-v104",
     "glv-v105",
-    "rnv-v105",
+    "mrv-v105",
+    "lsv-v109",
     "glv-u07",
     "mcv-h01",
     "bdv-u09",
@@ -98,5 +104,9 @@
   "ordre": "recentes",
   "ordre_note": "Demande du propriétaire (26/11 et 30/11) : les nouvelles vidéos partent en premier ; format v6 « Dans cette ville » avant tout le reste.",
   "exclude_note": "30/11 : versions avec le héros Enzo et des animaux, remplacées par mcv-v003, mrv-v002, mlv-v002, bdv-v003, mcv-v004 (consigne du propriétaire). 18/12 : dfv-v101 exclue (vidéo test du format court : sticker tronqué, ancienne légende). 20/12 : lsv-v105 exclue tant que la 1re vidéo test du format « histoire » n'est pas validée. lsv-v106 (version corrigée) aussi, jusqu'au feu vert du propriétaire sur le nouveau format. lsv-v107 : même histoire que lsv-v106 avec le nouveau son (nappe de basse), essai de comparaison, pas de publication sans feu vert. 22/12 : zmv-v105 et mcv-v009 (premières versions) bloquées le temps d'être refabriquées (image à corriger) ; à débloquer après contrôle. 22/12 matin : mcv-v010 bloquée (« la rame » s'entend « l'arabe »), zmv-v105 et glv-v106 en 3e version (distribution, prononciation) ; à débloquer après contrôle de la voix. mcv-v009 contrôlée, débloquée. bdv-v104 bloquée (98,98 % mal lu), refaite ; dfv-v105, rnv-v105, mrv-v104 : à débloquer après contrôle. 22/12 13 h : mcv-v010, glv-v106, dfv-v105, zmv-v105 contrôlées et débloquées ; bdv-v104 (4e version), rnv-v105 et mrv-v104 (2e version) encore à contrôler.",
-  "paused_note": "18/12 : reprise demandée par le propriétaire (« Tu peux continuer à poster ») ; 11/12–18/12 : pause pendant la refonte au format court."
+  "paused_note": "18/12 : reprise demandée par le propriétaire (« Tu peux continuer à poster ») ; 11/12–18/12 : pause pendant la refonte au format court.",
+  "pas_avant": {
+    "rnv-v105": "2026-12-31",
+    "zmv-v106": "2027-01-02"
+  }
 }
