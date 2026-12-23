@@ -1279,5 +1279,20 @@
     "published_at": "2026-12-22T21:03:20.883962+01:00",
     "commentaire_texte": "",
     "permalink": "https://www.instagram.com/reel/DhQ3Uc4ht3i/"
+  },
+  {
+    "episode_id": "dfv-v105",
+    "status": "published",
+    "attempt_at": "2026-12-23T12:02:53.728634+01:00",
+    "video_sha256": "d1a2caa07e509c0e1b859bbdd087e089bb6fee77a51f56aed6235600efabb073",
+    "caption_head": "Durifville, partie 1 : Un alien à la préfecture 😭\n\nLes vrais",
+    "duration_s": 59.2,
+    "trial": "refusé (400)",
+    "container_id": "18136523383677183",
+    "upload": "url_studio",
+    "media_id": "18027835178720913",
+    "published_at": "2026-12-23T12:03:46.476495+01:00",
+    "commentaire_texte": "",
+    "permalink": "https://www.instagram.com/reel/DhSecJugNK2/"
   }
 ]
