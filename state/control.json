@@ -24,10 +24,14 @@
     "dfv-v101",
     "lsv-v105",
     "lsv-v106",
-    "lsv-v107"
+    "lsv-v107",
+    "dfv-v106",
+    "bdv-v105",
+    "mcv-v011"
   ],
   "priority": [
     "rnv-v105",
+    "mcv-v011",
     "zmv-v106",
     "mlv-v104",
     "mcv-v010",
@@ -43,6 +47,8 @@
     "glv-v105",
     "mrv-v105",
     "lsv-v109",
+    "dfv-v106",
+    "bdv-v105",
     "glv-u07",
     "mcv-h01",
     "bdv-u09",
@@ -104,6 +110,7 @@
   "paused_note": "18/12 : reprise demandée par le propriétaire (« Tu peux continuer à poster ») ; 11/12–18/12 : pause pendant la refonte au format court.",
   "pas_avant": {
     "rnv-v105": "2026-12-31",
-    "zmv-v106": "2027-01-02"
+    "zmv-v106": "2027-01-02",
+    "mcv-v011": "2026-12-31"
   }
 }
