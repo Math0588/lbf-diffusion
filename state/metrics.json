@@ -1762,5 +1762,12 @@
     "window": "24h",
     "at": "2026-12-24T21:34:55.919138+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXjSDbryeW6nBzOeNKPqxzT\"}}"
+  },
+  {
+    "media_id": "18186355225434531",
+    "episode_id": "mlv-v104",
+    "window": "72h",
+    "at": "2026-12-25T12:05:10.808530+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2MLzrKW4_6VFJvBUogMdSf\"}}"
   }
 ]
