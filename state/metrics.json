@@ -1867,5 +1867,26 @@
     "window": "72h",
     "at": "2026-12-26T18:32:09.412224+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVZO9GbrZtQwA8ndROYcmYf\"}}"
+  },
+  {
+    "media_id": "17903440458397292",
+    "episode_id": "glv-v103",
+    "window": "7j",
+    "at": "2026-12-26T21:32:11.484887+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1Bx8lKQwwkY_7cwkVudWAC\"}}"
+  },
+  {
+    "media_id": "18028886423715193",
+    "episode_id": "mlv-v103",
+    "window": "72h",
+    "at": "2026-12-26T21:32:11.600508+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ah5zT0ibzeMeoiQsLUbxJaa\"}}"
+  },
+  {
+    "media_id": "18131935363928695",
+    "episode_id": "glv-v105",
+    "window": "24h",
+    "at": "2026-12-26T21:32:11.729139+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhHxtuS1odkGhLqoUmJuyRV\"}}"
   }
 ]
