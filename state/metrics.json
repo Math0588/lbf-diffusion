@@ -1923,5 +1923,12 @@
     "window": "24h",
     "at": "2026-12-27T18:03:46.104996+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYwf2uNPERAJ3jLQmbpnAZy\"}}"
+  },
+  {
+    "media_id": "17970957278979871",
+    "episode_id": "mrv-v104",
+    "window": "72h",
+    "at": "2026-12-27T18:33:45.040349+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnhnX4NnOLJVYiMjH0wv1DV\"}}"
   }
 ]
