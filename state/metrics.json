@@ -1986,5 +1986,12 @@
     "window": "24h",
     "at": "2026-12-28T18:05:04.111335+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AiOPuEIJbDihgd8d2w07Q55\"}}"
+  },
+  {
+    "media_id": "18187154047426354",
+    "episode_id": "glv-v104",
+    "window": "7j",
+    "at": "2026-12-28T18:35:24.131358+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADLlneczGfGyFsmAW3bKvD4\"}}"
   }
 ]
