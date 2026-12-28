@@ -1972,5 +1972,19 @@
     "window": "72h",
     "at": "2026-12-28T12:34:48.877273+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtFF_-P0uvqsiU1ZBmrKxGa\"}}"
+  },
+  {
+    "media_id": "18115831868275359",
+    "episode_id": "bdv-v104",
+    "window": "72h",
+    "at": "2026-12-28T18:05:03.942295+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMuXHrlNya7aM_hB-UAYeER\"}}"
+  },
+  {
+    "media_id": "18125112733978275",
+    "episode_id": "mlv-v105",
+    "window": "24h",
+    "at": "2026-12-28T18:05:04.111335+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AiOPuEIJbDihgd8d2w07Q55\"}}"
   }
 ]
