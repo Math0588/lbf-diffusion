@@ -310,6 +310,64 @@ def create_container(ep_id: str, params: dict, studio: bool = False) -> tuple[st
     return c["id"], "url"
 
 
+# --------------------------------------------------------------------------- feuilletons en parties (28/12)
+# state/control.json « feuilletons » : [{"titre": "La dernière part", "parties": ["glv-v108", "mlv-v107", "glv-v109"]}]
+# Une partie 1 ne part que si TOUTES les parties sont prêtes (jamais de suite promise qui n'existe pas), et seulement au
+# créneau de midi : la suite sort le même jour à 18 h et 21 h. Une partie n attend que la partie n-1 soit publiée.
+SUITE_RE = re.compile(r"^La partie (\d) arrive : abonne-toi pour ne pas la rater 🔔$", re.M)
+FIN_RE = re.compile(r"^La prochaine histoire arrive : abonne-toi 🔔$", re.M)
+
+
+def feuilletons(ctl, prets, publies, heure):
+    """(épisodes retenus, partie à publier maintenant). « prets » : épisodes fabriqués et non bloqués."""
+    retenus, suite = set(), None
+    for f in ctl.get("feuilletons") or []:
+        ps = list(f.get("parties") or [])
+        reste = [p for p in ps if p not in publies]
+        if not reste:
+            continue
+        if len(reste) == len(ps):       # pas commencé
+            retenus |= set(ps[1:])
+            if heure >= 16 or not all(p in prets for p in ps):
+                retenus.add(ps[0])
+        else:
+            retenus |= set(reste[1:])
+            if suite is None and reste[0] in prets:
+                suite = reste[0]
+    return retenus, suite
+
+
+def prochain_creneau(ctl, t):
+    """Date et heure du créneau suivant (heure de Paris), en ignorant celui qui est en train de publier."""
+    hs = sorted(tuple(map(int, s.split(":"))) for s in ctl.get("slots") or [])
+    for j in range(2):
+        for h, m in hs:
+            c = (t + dt.timedelta(days=j)).replace(hour=h, minute=m, second=0, microsecond=0)
+            if c > t + dt.timedelta(minutes=20):
+                return c
+    return None
+
+
+def legende_suite(ep_id, caption, ctl, prets, publies, t):
+    """La ligne « la partie 2 arrive » devient « la partie 2 sort le 29/12 à 18 h » quand c'est certain."""
+    fs = ctl.get("feuilletons") or []
+    for i, f in enumerate(fs):
+        ps = list(f.get("parties") or [])
+        if ep_id not in ps:
+            continue
+        k = ps.index(ep_id)
+        if k + 1 < len(ps):
+            c = prochain_creneau(ctl, t) if ps[k + 1] in prets else None
+            if c:
+                heure = f"{c.hour} h" + (f" {c.minute:02d}" if c.minute else "")
+                return SUITE_RE.sub(lambda m: f"La partie {m[1]} sort le {c.day}/{c.month:02d} à {heure} : abonne-toi pour ne pas la rater 🔔", caption)
+        else:
+            for g in fs[i + 1:]:
+                if g.get("titre") and all(p in prets and p not in publies for p in g["parties"]):
+                    return FIN_RE.sub(f"Prochaine histoire : « {g['titre']} ». Abonne-toi 🔔", caption)
+    return caption
+
+
 def next_episode(queue, pubs, assets=frozenset(), studio=None):
     fails = {}
     for p in pubs:
@@ -338,6 +396,11 @@ def next_episode(queue, pubs, assets=frozenset(), studio=None):
             log("Dates des vidéos illisibles : rien publié ce passage (seules les nouvelles versions sont autorisées)")
             return None
         done = done | {i for i in ids if dates.get(i, "") < cutoff}
+    publies = {p["episode_id"] for p in pubs if p["status"] in ("published", "publication_uncertain")}
+    retenus, suite = feuilletons(ctl, {i for i in ids if i not in done}, publies, now().hour)
+    if suite:                                       # un feuilleton commencé passe avant tout : l'heure promise est tenue
+        return {"episode_id": suite, "source": "studio", "title": ids[suite].get("title")}
+    done = done | retenus
     if ctl.get("ordre") == "recentes" and ids:      # la vidéo la plus récemment fabriquée part en premier
         dates = studio_dates()
         cands = [i for i in ids if i not in done]
@@ -428,6 +491,14 @@ def publish_one(item, pubs):
         over = STATE / "legendes" / f"{ep_id}.txt"      # légende réécrite après fabrication (prioritaire)
         if over.exists() and over.read_text(encoding="utf-8").strip():
             caption = over.read_text(encoding="utf-8").strip()
+        try:                                            # feuilleton : l'heure exacte de la partie suivante
+            ctl = load("control.json", {})
+            pas_avant = {i for i, d in (ctl.get("pas_avant") or {}).items() if now().date().isoformat() < str(d)}
+            prets = {i for i in studio_dates() if i not in set(ctl.get("exclude", [])) | pas_avant}
+            deja = {p["episode_id"] for p in pubs if p["status"] in ("published", "publication_uncertain")}
+            caption = legende_suite(ep_id, caption, ctl, prets, deja, now())
+        except Exception as e:                          # jamais de publication perdue pour une ligne de légende
+            log(f"Ligne « suite » laissée telle quelle : {type(e).__name__} {e}")
     else:
         caption = (folder / "caption.txt").read_text(encoding="utf-8")
         manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))

@@ -24,7 +24,13 @@
     "dfv-v101",
     "lsv-v105",
     "lsv-v106",
-    "lsv-v107"
+    "lsv-v107",
+    "glv-v108",
+    "mlv-v107",
+    "glv-v109",
+    "mcv-v012",
+    "mcv-v013",
+    "mcv-v014"
   ],
   "priority": [
     "rnv-v105",
@@ -51,6 +57,12 @@
     "mrv-v106",
     "lsv-v110",
     "bdv-v106",
+    "glv-v108",
+    "mlv-v107",
+    "glv-v109",
+    "mcv-v012",
+    "mcv-v013",
+    "mcv-v014",
     "mlv-v106",
     "glv-u07",
     "mcv-h01",
@@ -115,5 +127,24 @@
     "rnv-v105": "2026-12-31",
     "zmv-v106": "2027-01-02",
     "mcv-v011": "2026-12-31"
-  }
+  },
+  "feuilletons": [
+    {
+      "titre": "La dernière part",
+      "parties": [
+        "glv-v108",
+        "mlv-v107",
+        "glv-v109"
+      ]
+    },
+    {
+      "titre": "La télécommande",
+      "parties": [
+        "mcv-v012",
+        "mcv-v013",
+        "mcv-v014"
+      ]
+    }
+  ],
+  "feuilletons_note": "28/12, demande du propriétaire : des histoires en trois parties. Partie 1 à midi, suite à 18 h et 21 h, seulement si les trois vidéos sont prêtes et débloquées."
 }
