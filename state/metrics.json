@@ -1965,5 +1965,12 @@
     "window": "24h",
     "at": "2026-12-28T12:04:46.539784+01:00",
     "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Apwwb8N-j0ZSYhnd0lp4Rjr\"}}"
+  },
+  {
+    "media_id": "18122771564050099",
+    "episode_id": "rnv-v104",
+    "window": "72h",
+    "at": "2026-12-28T12:34:48.877273+01:00",
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtFF_-P0uvqsiU1ZBmrKxGa\"}}"
   }
 ]
