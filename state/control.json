@@ -58,6 +58,9 @@
     "mcv-v013",
     "mcv-v014",
     "mlv-v106",
+    "mrv-v107",
+    "mrv-v108",
+    "mrv-v109",
     "glv-u07",
     "mcv-h01",
     "bdv-u09",
@@ -137,6 +140,14 @@
         "mcv-v012",
         "mcv-v013",
         "mcv-v014"
+      ]
+    },
+    {
+      "titre": "Qui a pété ?",
+      "parties": [
+        "mrv-v107",
+        "mrv-v108",
+        "mrv-v109"
       ]
     }
   ],
