@@ -29,7 +29,6 @@
   "priority": [
     "rnv-v105",
     "mcv-v011",
-    "zmv-v106",
     "mlv-v104",
     "mcv-v010",
     "glv-v106",
@@ -61,7 +60,11 @@
     "mrv-v107",
     "mrv-v108",
     "mrv-v109",
+    "bdv-v107",
+    "bdv-v108",
+    "bdv-v109",
     "glv-u07",
+    "zmv-v106",
     "mcv-h01",
     "bdv-u09",
     "mcv-u07",
@@ -149,7 +152,16 @@
         "mrv-v108",
         "mrv-v109"
       ]
+    },
+    {
+      "titre": "Qui a pris le homard ?",
+      "parties": [
+        "bdv-v107",
+        "bdv-v108",
+        "bdv-v109"
+      ]
     }
   ],
-  "feuilletons_note": "28/12, demande du propriétaire : des histoires en trois parties. Partie 1 à midi, suite à 18 h et 21 h, seulement si les trois vidéos sont prêtes et débloquées."
+  "feuilletons_note": "28/12, demande du propriétaire : des histoires en trois parties. Partie 1 à midi, suite à 18 h et 21 h, seulement si les trois vidéos sont prêtes et débloquées.",
+  "reserve_note": "30/12 : zmv-v106 (la galette) passe derrière les feuilletons ; elle ne part que si un créneau n'a aucune histoire prête."
 }
