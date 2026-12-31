@@ -63,6 +63,9 @@
     "bdv-v107",
     "bdv-v108",
     "bdv-v109",
+    "lsv-v111",
+    "lsv-v112",
+    "lsv-v113",
     "glv-u07",
     "zmv-v106",
     "mcv-h01",
@@ -159,6 +162,14 @@
         "bdv-v107",
         "bdv-v108",
         "bdv-v109"
+      ]
+    },
+    {
+      "titre": "Qui tape au plafond ?",
+      "parties": [
+        "lsv-v111",
+        "lsv-v112",
+        "lsv-v113"
       ]
     }
   ],
