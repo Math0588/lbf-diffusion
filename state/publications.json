@@ -1709,5 +1709,20 @@
     "published_at": "2027-01-01T21:01:23.804722+01:00",
     "commentaire_texte": "",
     "permalink": "https://www.instagram.com/reel/DhqnFJpuZWc/"
+  },
+  {
+    "episode_id": "bdv-v107",
+    "status": "published",
+    "attempt_at": "2027-01-02T12:00:39.199754+01:00",
+    "video_sha256": "6d0f77b3bd2b628bd755be80cb1631af2f8ed3ede94ee5a32ab3b6ffb30933da",
+    "caption_head": "Qui a commandé le homard ? Partie 1 sur 3 👀\n\nLa partie 2 sor",
+    "duration_s": 60.27,
+    "trial": "refusé (400)",
+    "container_id": "18139553050677183",
+    "upload": "url_studio",
+    "media_id": "18107637287644868",
+    "published_at": "2027-01-02T12:02:12.286754+01:00",
+    "commentaire_texte": "",
+    "permalink": "https://www.instagram.com/reel/DhsOK33A5T6/"
   }
 ]
